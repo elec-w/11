@@ -123,7 +123,7 @@ html.home-page body::before {
 
 
 /* PS4 automatic host screen */
-html:has(body.host-screen), body.host-screen {
+body.host-screen {
   width: 100%;
   height: 100%;
   min-height: 100vh;
@@ -140,7 +140,7 @@ body.host-screen {
   justify-content: space-between;
   box-sizing: border-box;
   background-color: #03102b;
-  background-image: linear-gradient(180deg, rgba(0,12,38,.08), rgba(0,8,28,.08)), url("../electronic-world-banner.png");
+  background-image: linear-gradient(180deg, rgba(0,12,38,.08), rgba(0,8,28,.08)), url("electronic-world-banner.png");
   background-position: center center;
   background-repeat: no-repeat;
   background-size: 100% 100%;
