@@ -1,10 +1,17 @@
 <!DOCTYPE html>
-<html manifest="wobkot.manifest">
+<html lang="ar" dir="rtl" manifest="wobkot.manifest">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>عالم الالكترونيات | Electronic World</title>
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="host-screen">
+<header class="host-brand">عالم الالكترونيات <span>Electronic World</span></header>
+<main class="host-status">
+<h1 id="msgs">جارِ بدء تثبيت الكاش.....</h1>
+<p>PS4 HOST • Electronic World</p>
+</main>
 <script>
 history.replaceState(null,null,'index.html');var histlength=history.length;history.go(-histlength);
 function DLProgress(e){Percent=(Math.round(e.loaded / e.total * 100));window.msgs.innerHTML="جاري تثبيت ذاكرة التخزين المؤقت دون اتصال بالإنترنت " + Percent + "%";}
@@ -14,10 +21,5 @@ window.applicationCache.oncached=function(e){DisplayCacheProgress();};
 window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
 window.applicationCache.onerror=function(e){window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Your Browser ...";};
 </script>
-<h1>عالم الالكترونيات | Electronic World</h1>
-
-<br>
-<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">جارِ بدء تثبيت الكاش.....</h1>
-<h1 style="margin-top: 43px;"></h1>
 </body>
 </html>
