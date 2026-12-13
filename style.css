@@ -120,3 +120,68 @@ html.home-page body::before {
   .firmware-card { min-height: 65px; }
   .firmware-card .fw-number { font-size: 21px; }
 }
+
+
+/* PS4 automatic host screen */
+html:has(body.host-screen), body.host-screen {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  overflow: hidden !important;
+}
+body.host-screen {
+  min-height: 100vh;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  background-color: #03102b;
+  background-image: linear-gradient(180deg, rgba(0,12,38,.08), rgba(0,8,28,.08)), url("../electronic-world-banner.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+body.host-screen::before { display: none; }
+.host-brand {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 18px;
+  color: #ffe23b;
+  background: rgba(0,18,52,.66);
+  border-bottom: 1px solid rgba(255,220,35,.55);
+  font-size: clamp(17px, 2.5vw, 25px);
+  font-weight: 800;
+  text-align: center;
+  text-shadow: 0 2px 7px #000;
+}
+.host-brand span { color: #fff; font-size: .72em; margin-right: 8px; }
+.host-status {
+  box-sizing: border-box;
+  width: min(90%, 650px);
+  margin: auto 0 5vh;
+  padding: 12px 18px;
+  border: 1px solid rgba(255,218,39,.72);
+  border-radius: 12px;
+  background: rgba(0,10,35,.78);
+  box-shadow: 0 4px 18px rgba(0,0,0,.45);
+  text-align: center;
+}
+body.host-screen #msgs {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(18px, 3vw, 27px);
+  line-height: 1.4;
+}
+.host-status p {
+  margin: 6px 0 0;
+  color: #ffe23b;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+@media (max-aspect-ratio: 4/3) {
+  body.host-screen { background-size: cover; }
+}
