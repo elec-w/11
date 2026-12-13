@@ -1,1 +1,122 @@
 html{background:#050b1c!important;background-color:#050b1c!important;color:#fff;text-align:center;overflow:hidden}body{position:relative;width:100%;height:100vh;min-height:100%;margin:0;padding:0;overflow:hidden;background-color:#050b1c;background-image:linear-gradient(rgba(2,8,25,.08),rgba(2,8,25,.16)),url("electronic-world-banner.png");background-position:center center;background-repeat:no-repeat;background-attachment:fixed;background-size:100% 100%;color:#fff;font-family:"Segoe UI",Arial,Helvetica,sans-serif}body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 12%,rgba(0,111,255,.26),transparent 55%),linear-gradient(135deg,rgba(0,28,85,.12),transparent 50%)}#menu,#crypto,#progress,#tools,#lnx,#mods{position:relative;z-index:1}h1{position:relative;z-index:1;font-family:"Segoe UI",Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:0;text-shadow:0 2px 8px #000;font-size:25px;color:#fff}#msgs{position:relative;z-index:1;font-size:30px;font-weight:700}#msgs.page-title{font-size:25px;color:#ffd52a;text-shadow:0 2px 10px #000,0 0 14px rgba(0,112,255,.65)}a{text-decoration:none}.btn,a{position:relative;z-index:1}.btn{background:linear-gradient(180deg,#0758bc 0%,#032b68 100%);color:#fff;width:227px;min-height:46px;padding:7px 10px;text-align:center;font-size:20px;margin:8px 5px;border:1px solid #159cff;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.55),0 0 10px rgba(0,119,255,.25),inset 0 1px 0 rgba(255,255,255,.16);transition:background .2s,border-color .2s;cursor:pointer}.btn:hover{background:linear-gradient(180deg,#087be9 0%,#03418f 100%);border-color:#ffe02b;box-shadow:0 0 15px rgba(0,145,255,.6)}.btn:active{background:#00265d}.btn-onln{background:linear-gradient(180deg,#167b16 0%,#084708 100%);border-color:#40bd40}.btn-onln:hover{background:linear-gradient(180deg,#229b22 0%,#106510 100%);border-color:#ffe02b}.btn-alt{background:linear-gradient(180deg,#c51b16 0%,#750d13 100%);border-color:#ff5147}.btn-alt:hover{background:linear-gradient(180deg,#ed3025 0%,#970f18 100%);border-color:#ffe02b}.btn-multi{background:linear-gradient(180deg,#e5a900 0%,#936000 100%);border-color:#ffe02b;color:#101010;font-weight:700}.btn-multi:hover{background:linear-gradient(180deg,#ffd52a 0%,#b97800 100%);border-color:#fff}.brand-banner{display:none!important}hr{position:relative;z-index:1;width:92%;margin:8px auto;border:0;height:2px;background:linear-gradient(to right,transparent,#087bff,#ffd52a,#087bff,transparent)}@media(max-height:760px){.brand-banner{display:none!important}h1{font-size:21px}.btn{margin-top:5px;margin-bottom:5px}}
+
+/* Electronic World landing page only */
+html.home-page, html.home-page body {
+  min-height: 100%;
+  height: auto;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+html.home-page body {
+  box-sizing: border-box;
+  min-height: 100vh;
+  margin: 0;
+  padding: 30px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #050b1c;
+  background-image: linear-gradient(180deg, rgba(2,8,25,.36), rgba(2,8,25,.82)), url("electronic-world-banner.png");
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+html.home-page body::before {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  content: "";
+  background: radial-gradient(ellipse at 50% 5%, rgba(0,125,255,.28), transparent 58%);
+}
+.home-header, .home-main, .home-footer {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 980px);
+  box-sizing: border-box;
+}
+.home-header { text-align: center; margin: 8px auto 26px; }
+.home-title {
+  margin: 0;
+  color: #ffd52a;
+  font-size: clamp(27px, 5vw, 44px);
+  line-height: 1.35;
+  text-shadow: 0 3px 12px #000, 0 0 18px rgba(0,112,255,.55);
+}
+.home-subtitle {
+  margin: 8px 0 0;
+  color: #f3f7ff;
+  font-size: clamp(14px, 2.5vw, 19px);
+  text-shadow: 0 2px 7px #000;
+}
+.home-section-title {
+  margin: 0 0 16px;
+  color: #fff;
+  text-align: center;
+  font-size: 20px;
+  text-shadow: 0 2px 8px #000;
+}
+.firmware-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  width: 100%;
+}
+.firmware-card {
+  display: flex;
+  min-height: 76px;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 13px 12px;
+  border: 1px solid rgba(49,169,255,.85);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(7,91,190,.96), rgba(3,30,75,.97));
+  box-shadow: 0 5px 18px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.16);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  transition: transform .16s ease, border-color .16s ease, background .16s ease;
+}
+.firmware-card:hover, .firmware-card:focus {
+  transform: translateY(-2px);
+  border-color: #ffe02b;
+  background: linear-gradient(145deg, rgba(8,124,230,.98), rgba(3,52,111,.98));
+  outline: none;
+}
+.firmware-card.primary {
+  border-color: #ffe02b;
+  background: linear-gradient(145deg, #e3a900, #875400);
+  color: #101522;
+}
+.firmware-card .fw-number { font-size: 23px; font-weight: 800; line-height: 1.2; }
+.firmware-card .fw-description { font-size: 13px; opacity: .94; }
+.firmware-card.primary .fw-description { color: #171717; }
+.home-tools {
+  display: flex;
+  justify-content: center;
+  margin: 18px 0 0;
+}
+.home-tools .firmware-card { width: min(100%, 340px); min-height: 54px; }
+.home-footer {
+  margin: 27px auto 0;
+  padding: 15px 12px 4px;
+  border-top: 1px solid rgba(255,213,42,.55);
+  color: #f2f5ff;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.9;
+  text-shadow: 0 2px 7px #000;
+}
+.home-footer strong { color: #ffd52a; }
+.home-footer a { color: #8fd0ff; text-decoration: none; }
+@media (max-width: 520px) {
+  html.home-page body { padding: 22px 13px 18px; }
+  .home-header { margin-bottom: 20px; }
+  .firmware-grid { grid-template-columns: 1fr; gap: 10px; }
+  .firmware-card { min-height: 65px; }
+  .firmware-card .fw-number { font-size: 21px; }
+}
