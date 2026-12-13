@@ -1,7 +1,8 @@
 CACHE MANIFEST
-# Electronic World banner refresh 2026-12-13 
+# Electronic World offline banner cache v2
 
 CACHE:
+../electronic-world-banner.png
 ../style.css
 ../waves.svg
 goldhen_2.4b18.14.bin
